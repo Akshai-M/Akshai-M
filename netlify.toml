@@ -1,0 +1,8 @@
+[build]
+  publish = "site"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/cards/*"
+  to = "/.netlify/functions/card/:splat"
+  status = 200

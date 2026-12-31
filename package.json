@@ -14,8 +14,7 @@
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "6.0.2",
-    "simple-icons": "16.42.0",
-    "subset-font": "2.10.0"
+    "simple-icons": "16.42.0"
   },
   "private": true
 }

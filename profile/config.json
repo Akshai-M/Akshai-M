@@ -21,21 +21,70 @@
     }
   ],
   "stack": [
-    { "name": "HTML5", "icon": "html5" },
-    { "name": "CSS3", "icon": "css" },
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "TypeScript", "icon": "typescript" },
-    { "name": "React", "icon": "react" },
-    { "name": "Next.js", "icon": "nextdotjs" },
-    { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "Express", "icon": "express" },
-    { "name": "Python", "icon": "python" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "MongoDB", "icon": "mongodb" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "Kubernetes", "icon": "kubernetes" },
-    { "name": "Tailwind", "icon": "tailwindcss" },
-    { "name": "Git", "icon": "git" },
-    { "name": "Linux", "icon": "linux" }
-  ]
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Kubernetes",
+      "icon": "kubernetes"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    }
+  ],
+  "cardBase": "https://akshai-m.netlify.app/cards"
 }
