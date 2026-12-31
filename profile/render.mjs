@@ -226,6 +226,13 @@ function headerCard(th) {
 
   // name: 35 x 7 squares. Random contribution graph underneath, the name lights up on top
   const P = 20, C = 16, COLS = 35, ROWS = 7, X0 = 290, Y0 = 84;
+  // background: the same red as the name, on a random pattern, so the name still reads
+  const rng = mulberry32(7);
+  for (let r = 0; r < ROWS; r++) {
+    for (let c = 0; c < COLS; c++) {
+      if (rng() < 0.4) s += R(X0 + c * P, Y0 + r * P, C, C, { fill: ramp(th, 1), rx: 3 });
+    }
+  }
   for (const [r, c] of glyphCells(cfg.name, COLS)) {
     s += R(X0 + c * P, Y0 + r * P, C, C, { fill: ramp(th, 1), rx: 3, cls: 'p', delay: c * 0.05 });
   }
