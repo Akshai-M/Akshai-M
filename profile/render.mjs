@@ -226,13 +226,6 @@ function headerCard(th) {
 
   // name: 35 x 7 squares. Random contribution graph underneath, the name lights up on top
   const P = 20, C = 16, COLS = 35, ROWS = 7, X0 = 290, Y0 = 84;
-  const rng = mulberry32(7);
-  for (let r = 0; r < ROWS; r++) {
-    for (let c = 0; c < COLS; c++) {
-      const lvl = rng() < 0.6 ? 0 : 1; // quiet background so the name stands out
-      s += R(X0 + c * P, Y0 + r * P, C, C, { fill: ramp(th, lvl / 4), rx: 3 });
-    }
-  }
   for (const [r, c] of glyphCells(cfg.name, COLS)) {
     s += R(X0 + c * P, Y0 + r * P, C, C, { fill: ramp(th, 1), rx: 3, cls: 'p', delay: c * 0.05 });
   }
@@ -245,8 +238,6 @@ function headerCard(th) {
   s += `<g clip-path="url(#nc)">${R(X0, Y0 - 6, 220, ROWS * P + 6, { fill: 'url(#sheen)', cls: 'sw', style: 'opacity:0', delay: 1.4 })}</g>`;
 
   s += TX(X0, 262, cfg.role, { size: 17, bold: true });
-  s += R(X0, 284, 9, 9, { fill: th.accent, rx: 2 });
-  s += TX(X0 + 18, 293, cfg.location, { size: 14, cls: 's' });
   return s;
 }
 
