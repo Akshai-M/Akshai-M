@@ -1,0 +1,147 @@
+{
+  "username": "Akshai-M",
+  "name": "AKSHAI",
+  "role": "Unearthing the Tech Frontier: Beyond the Binary",
+  "location": "India",
+  "about": [
+    {
+      "message": "building SkillLens and irp-lens, my current projects",
+      "when": "today"
+    },
+    {
+      "message": "learning how the card renderer and GitHub GraphQL fit together",
+      "when": "this week"
+    },
+    {
+      "message": "shipped my Portfolio repo",
+      "when": "last month"
+    },
+    {
+      "message": "init: full stack developer, Akshai Kumar",
+      "when": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Kubernetes",
+      "icon": "kubernetes"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "SkillLens",
+      "description": "TODO: one sentence about SkillLens",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "Dashboard"
+      ]
+    },
+    {
+      "repo": "irp-lens",
+      "description": "TODO: one sentence about irp-lens",
+      "language": "TypeScript",
+      "tags": [
+        "Web app"
+      ]
+    },
+    {
+      "repo": "lo-metrics-hq",
+      "description": "TODO: one sentence about lo-metrics-hq",
+      "language": "TypeScript",
+      "tags": [
+        "Metrics"
+      ]
+    },
+    {
+      "repo": "Portfolio",
+      "description": "TODO: one sentence about Portfolio",
+      "language": "TypeScript",
+      "tags": [
+        "Portfolio"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Akshai-M",
+      "icon": "github"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/TODO",
+      "icon": "instagram"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/TODO",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:TODO@example.com",
+      "icon": "gmail"
+    }
+  ]
+}

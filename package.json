@@ -1,0 +1,22 @@
+{
+  "name": "akshai-m-profile",
+  "version": "1.0.0",
+  "description": "Builds the animated card profile README",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "6.0.2",
+    "sharp": "0.35.6",
+    "simple-icons": "16.42.0",
+    "subset-font": "2.10.0"
+  },
+  "private": true
+}
