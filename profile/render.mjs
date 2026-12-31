@@ -307,6 +307,46 @@ function stackCard(th) {
   return s;
 }
 
+// Our own trophy design: one tile per stat, with a pixel-letter tier (S, A, B, C) from a log scale
+function trophiesCard(th) {
+  const t = D.totals;
+  const items = [
+    ['commits', 'last year', t.commits],
+    ['pull requests', 'all time', t.prs],
+    ['issues', 'all time', t.issues],
+    ['stars', 'received', t.stars],
+    ['repos', 'owned', t.repos],
+    ['followers', 'people', t.followers],
+    ['following', 'people', t.following],
+    ['contributions', 'last year', t.contributionsLastYear],
+  ];
+  const max = Math.max(1, ...items.map(([, , v]) => v));
+  const tierOf = (v) => {
+    const score = v > 0 ? Math.log10(v + 1) / Math.log10(max + 1) : 0;
+    if (score >= 0.92) return { letter: 'S', fill: th.sq[4] };
+    if (score >= 0.8) return { letter: 'A', fill: th.sq[3] };
+    if (score >= 0.6) return { letter: 'B', fill: th.sq[2] };
+    return { letter: 'C', fill: th.sq[1] };
+  };
+  const W = 280, TH = 120, GAP = 16, X0 = 56, Y0 = 84;
+  let s = frame(th, 1280, Y0 + 2 * TH + GAP + 24) + head(th, 'trophies', 'tier by log scale');
+  if (SAMPLE) s += TX(1240, 52, 'Sample data', { size: 12, cls: 's', anchor: 'end' });
+  items.forEach(([label, sub, v], i) => {
+    const x = X0 + (i % 4) * (W + GAP);
+    const y = Y0 + Math.floor(i / 4) * (TH + GAP);
+    const tier = tierOf(v);
+    let inner = R(x, y, W, TH, { rx: 12, fill: th.tile, stroke: th.border, sw: 2 });
+    inner += TX(x + 20, y + 30, label, { size: 13, cls: 's' });
+    inner += TX(x + 20, y + 74, fmt(v), { size: 30, bold: true });
+    inner += TX(x + 20, y + 98, sub, { size: 12, cls: 's' });
+    // tier letter drawn in pixels, top right
+    const px = x + W - 20 - 5 * 6, py = y + 18;
+    for (const [r, c] of glyphCells(tier.letter, 5)) inner += R(px + c * 6, py + r * 6, 5, 5, { rx: 1, fill: tier.fill });
+    s += `<g class="fl" style="animation-delay:${(i * 0.12).toFixed(2)}s">${inner}</g>`;
+  });
+  return s;
+}
+
 function statsCard(th) {
   let s = frame(th, 630, 420) + head(th, 'stats', 'gh api, log scale');
   if (SAMPLE) s += TX(590, 52, 'Sample data', { size: 12, cls: 's', anchor: 'end' });
@@ -376,7 +416,7 @@ function blocks(mode, base) {
   const center = (inner) => `<p align="center">\n  ${inner}\n</p>`;
   const out = [
     center(pic('header', `${cfg.name}, drawn as a pixel grid`)),
-    center(`<img src="https://github-trophies.vercel.app/?username=${cfg.username.toLowerCase()}" alt="GitHub trophies" />`),
+    center(pic('trophies', 'Trophies: commits, pull requests, issues, stars, repos, followers, following and contributions')),
     center(pic('about', 'About: a git log of recent work')),
     center(pic('stack', `Stack: ${cfg.stack.map((t) => t.name).join(', ')}`)),
     center(pic('stats', 'GitHub stats: commits, pull requests, issues, stars and repos', '49%') + ' ' +
@@ -388,6 +428,7 @@ function blocks(mode, base) {
 // ---------- build ----------
 const LIST = [
   ['header', 1280, 330, `${cfg.name} header`, headerCard],
+  ['trophies', 1280, 364, 'Trophies', trophiesCard],
   ['about', 1280, aboutHeight(), 'About: git log', aboutCard],
   ['stack', 1280, 364, 'Stack', stackCard],
   ['stats', 630, 420, 'Stats', statsCard],

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=akshai-m" alt="GitHub trophies" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/trophies-dark.svg"><img src="profile/cards/trophies-light.svg" width="100%" alt="Trophies: commits, pull requests, issues, stars, repos, followers, following and contributions"></picture>
 </p>
 
 <p align="center">
